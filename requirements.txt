@@ -1,0 +1,5 @@
+sys
+PyQt5.QtWidgets -> QApplication, QWidget, QLabel, QVBoxLayout
+PyQt5.QtCore -> QTimer, QTime, Qt
+#Optional:
+PyQt5.Gui -> QFont, QFontDatabase
